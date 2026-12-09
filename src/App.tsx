@@ -2,6 +2,7 @@ import ClassComponent from "./components/ClassComponent.tsx";
 import FunctionalComponent from "./components/FunctionalComponent.tsx";
 import ArrowFunctionalComponent from "./components/ArrowFunctionalComponent.tsx";
 import ArrowFunctionalComponentWithProps from "./components/ArrowFunctionalComponentWithProps.tsx";
+import ArrowFunctionalComponentWithPropsType from "./components/ArrowFunctionalComponentWithPropsType.tsx";
 
 function App() {
 
@@ -11,6 +12,17 @@ function App() {
       <FunctionalComponent/>
       <ArrowFunctionalComponent/>
       <ArrowFunctionalComponentWithProps title="I am an Arrow Functional Component with Props"/>
+      <ArrowFunctionalComponentWithPropsType
+          title="I am an Arrow Functional Component with Props"
+          description="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet at commodi deserunt,
+        earum enim sit voluptatem! Ab accusantium alias aliquam aliquid architecto consectetur debitis
+        dolore dolorem dolores dolorum enim fugiat fugit illo ipsam, laborum molestiae natus necessitatibus
+        nulla odio officia officiis placeat quae quas suscipit tempora temporibus vitae voluptates!
+        Amet beatae culpa cupiditate dicta doloremque earum excepturi harum impedit incidunt ipsam iste
+        itaque, laudantium libero modi mollitia nihil, nulla placeat quasi ratione recusandae rem sapiente,
+        ut veritatis! Aliquam at atque distinctio eum eveniet hic, ipsa minima necessitatibus nulla odio
+        pariatur quam quia quos sed temporibus ut vel? Nesciunt omnis, voluptate."
+      />
 
     </>
   )
