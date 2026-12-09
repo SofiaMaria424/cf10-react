@@ -3,6 +3,7 @@ import FunctionalComponent from "./components/FunctionalComponent.tsx";
 import ArrowFunctionalComponent from "./components/ArrowFunctionalComponent.tsx";
 import ArrowFunctionalComponentWithProps from "./components/ArrowFunctionalComponentWithProps.tsx";
 import ArrowFunctionalComponentWithPropsType from "./components/ArrowFunctionalComponentWithPropsType.tsx";
+import Card from "./components/Card.tsx";
 
 function App() {
 
@@ -23,6 +24,15 @@ function App() {
         ut veritatis! Aliquam at atque distinctio eum eveniet hic, ipsa minima necessitatibus nulla odio
         pariatur quam quia quos sed temporibus ut vel? Nesciunt omnis, voluptate."
       />
+      <Card
+          title="I am an Arrow Functional Component with Props"
+          description="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet at commodi deserunt,
+        earum enim sit voluptatem! Ab accusantium alias aliquam aliquid architecto consectetur debitis
+        dolore dolorem dolores dolorum enim fugiat fugit illo ipsam, laborum molestiae natus necessitatibus
+        nulla odio officia officiis placeat quae quas suscipit tempora temporibus vitae voluptates!"
+      >
+        <p>This is a Component Composition</p>
+      </Card>
 
     </>
   )
