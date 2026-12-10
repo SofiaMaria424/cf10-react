@@ -6,6 +6,7 @@ import ArrowFunctionalComponentWithPropsType from "./components/ArrowFunctionalC
 import Card from "./components/Card.tsx";
 import LayoutWithTitle from "@/components/LayoutWithTitle.tsx";
 import UserList from "@/components/UserList.tsx";
+import FunctionalComponentWithState from "@/components/FunctionalComponentWithState.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -39,6 +40,7 @@ function App() {
                     <p>This is a Component Composition</p>
                 </Card>
                 <UserList/>
+                <FunctionalComponentWithState/>
             </LayoutWithTitle>
             {/*</Layout>*/}
         </>
