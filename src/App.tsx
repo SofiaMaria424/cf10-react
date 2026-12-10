@@ -5,10 +5,11 @@ import ArrowFunctionalComponentWithProps from "./components/ArrowFunctionalCompo
 import ArrowFunctionalComponentWithPropsType from "./components/ArrowFunctionalComponentWithPropsType.tsx";
 import Card from "./components/Card.tsx";
 import LayoutWithTitle from "@/components/LayoutWithTitle.tsx";
-import UserList from "@/components/UserList.tsx";
-import FunctionalComponentWithState from "@/components/FunctionalComponentWithState.tsx";
-import Counter from "./components/Counter.tsx";
-import CounterWithMoreStates from "@/components/CounterWithMoreStates.tsx";
+import CounterAdvanced from "@/components/CounterAdvanced.tsx";
+//import UserList from "@/components/UserList.tsx";
+//import FunctionalComponentWithState from "@/components/FunctionalComponentWithState.tsx";
+//import Counter from "./components/Counter.tsx";
+//import CounterWithMoreStates from "@/components/CounterWithMoreStates.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -41,10 +42,11 @@ function App() {
                 >
                     <p>This is a Component Composition</p>
                 </Card>
-                <UserList/>
-                <FunctionalComponentWithState/>
-                <Counter/>
-                <CounterWithMoreStates/>
+                {/*<UserList/>*/}
+                {/* <FunctionalComponentWithState/>*/}
+                {/*<Counter/>*/}
+                {/*<CounterWithMoreStates/>*/}
+                <CounterAdvanced/>
             </LayoutWithTitle>
             {/*</Layout>*/}
         </>
