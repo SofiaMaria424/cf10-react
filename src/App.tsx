@@ -7,6 +7,7 @@ import Card from "./components/Card.tsx";
 import LayoutWithTitle from "@/components/LayoutWithTitle.tsx";
 import UserList from "@/components/UserList.tsx";
 import FunctionalComponentWithState from "@/components/FunctionalComponentWithState.tsx";
+import Counter from "./components/Counter.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -41,6 +42,7 @@ function App() {
                 </Card>
                 <UserList/>
                 <FunctionalComponentWithState/>
+                <Counter/>
             </LayoutWithTitle>
             {/*</Layout>*/}
         </>
