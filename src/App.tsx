@@ -6,12 +6,14 @@
 import Card from "./components/Card.tsx";
 import LayoutWithTitle from "@/components/LayoutWithTitle.tsx";
 //import UserList from "@/components/UserList.tsx";
+//import CounterWithoutState from "@/components/CounterWithoutState.tsx";
 //import FunctionalComponentWithState from "@/components/FunctionalComponentWithState.tsx";
 //import ClassComponentWithState from "@/components/ClassComponentWithState.tsx";
 //import Counter from "@/components/Counter.tsx";
 //import CounterWithMoreStates from "@/components/CounterWithMoreStates.tsx";
 //import CounterAdvanced from "@/components/CounterAdvanced.tsx";
-import NameChanger from "@/components/NameChanger.tsx";
+//import NameChanger from "@/components/NameChanger.tsx";
+import StateWithArray from "@/components/StateWithArray.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -54,7 +56,7 @@ function App() {
                     {/*<CounterWithMoreStates/>*/}
                     {/*<CounterAdvanced/>*/}
                     {/*<NameChanger/>*/}
-                    <NameChanger/>
+                    <StateWithArray/>
                 </Card>
 
 
