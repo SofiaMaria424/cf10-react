@@ -3,9 +3,6 @@
 //import ArrowFunctionalComponent from "./components/ArrowFunctionalComponent.tsx";
 //import ArrowFunctionalComponentWithProps from "./components/ArrowFunctionalComponentWithProps.tsx";
 //import ArrowFunctionalComponentWithPropsType from "./components/ArrowFunctionalComponentWithPropsType.tsx";
-import Card from "./components/Card.tsx";
-import LayoutWithTitle from "@/components/LayoutWithTitle.tsx";
-import CounterAdvancedWithCustomHook from "@/components/CounterAdvancedWithCustomHook.tsx";
 //import UserList from "@/components/UserList.tsx";
 //import CounterWithoutState from "@/components/CounterWithoutState.tsx";
 //import FunctionalComponentWithState from "@/components/FunctionalComponentWithState.tsx";
@@ -16,6 +13,10 @@ import CounterAdvancedWithCustomHook from "@/components/CounterAdvancedWithCusto
 //import NameChanger from "@/components/NameChanger.tsx";
 //import StateWithArray from "@/components/StateWithArray.tsx";
 // import Layout from "@/components/Layout.tsx";
+//import CounterAdvancedWithCustomHook from "@/components/CounterAdvancedWithCustomHook.tsx";
+import Card from "./components/Card.tsx";
+import LayoutWithTitle from "@/components/LayoutWithTitle.tsx";
+import NameChangerWithEffect from "@/components/NameChangerWithEffect.tsx";
 
 function App() {
 
@@ -58,7 +59,8 @@ function App() {
                     {/*<CounterAdvanced/>*/}
                     {/*<NameChanger/>*/}
                     {/*<StateWithArray/>*/}
-                    <CounterAdvancedWithCustomHook/>
+                    {/*<CounterAdvancedWithCustomHook/>*/}
+                    <NameChangerWithEffect/>
 
                 </Card>
 
