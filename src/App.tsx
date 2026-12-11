@@ -14,9 +14,14 @@
 //import StateWithArray from "@/components/StateWithArray.tsx";
 // import Layout from "@/components/Layout.tsx";
 //import CounterAdvancedWithCustomHook from "@/components/CounterAdvancedWithCustomHook.tsx";
+//import NameChangerWithEffect from "@/components/NameChangerWithEffect.tsx";
+//import Timer from "./components/Timer.tsx";
 import Card from "./components/Card.tsx";
 import LayoutWithTitle from "@/components/LayoutWithTitle.tsx";
-import NameChangerWithEffect from "@/components/NameChangerWithEffect.tsx";
+import CountDown from "@/components/CountDown.tsx";
+
+
+
 
 function App() {
 
@@ -60,7 +65,9 @@ function App() {
                     {/*<NameChanger/>*/}
                     {/*<StateWithArray/>*/}
                     {/*<CounterAdvancedWithCustomHook/>*/}
-                    <NameChangerWithEffect/>
+                    {/*<NameChangerWithEffect/>*/}
+                    {/*<Timer/>*/}
+                    <CountDown/>
 
                 </Card>
 
