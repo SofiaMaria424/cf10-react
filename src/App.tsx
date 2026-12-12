@@ -20,9 +20,10 @@
 //import OnlineStatus from "./components/OnlineStatus.tsx";
 //import AutoRedirect from "@/components/AutoRedirect.tsx";
 //import WindowsSize from "@/components/WindowsSize.tsx";
+//import FocusInput from "@/components/FocusInput.tsx";
 import Card from "./components/Card.tsx";
 import LayoutWithTitle from "@/components/LayoutWithTitle.tsx";
-import FocusInput from "@/components/FocusInput.tsx";
+import CounterWithRef from "@/components/CounterWithRef.tsx";
 
 
 
@@ -73,7 +74,7 @@ function App() {
                     {/*<OnlineStatus/>*/}
                     {/*<AutoRedirect/>*/}
                     {/*<WindowsSize/>*/}
-                    <FocusInput/>
+                    <CounterWithRef/>
 
                 </Card>
 
