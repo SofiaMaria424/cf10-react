@@ -12,17 +12,17 @@
 //import CounterAdvanced from "@/components/CounterAdvanced.tsx";
 //import NameChanger from "@/components/NameChanger.tsx";
 //import StateWithArray from "@/components/StateWithArray.tsx";
-// import Layout from "@/components/Layout.tsx";
+//import Layout from "@/components/Layout.tsx";
 //import CounterAdvancedWithCustomHook from "@/components/CounterAdvancedWithCustomHook.tsx";
 //import NameChangerWithEffect from "@/components/NameChangerWithEffect.tsx";
 //import Timer from "./components/Timer.tsx";
 //import CountDown from "@/components/CountDown.tsx";
 //import OnlineStatus from "./components/OnlineStatus.tsx";
 //import AutoRedirect from "@/components/AutoRedirect.tsx";
+//import WindowsSize from "@/components/WindowsSize.tsx";
 import Card from "./components/Card.tsx";
 import LayoutWithTitle from "@/components/LayoutWithTitle.tsx";
-import WindowsSize from "@/components/WindowsSize.tsx";
-
+import FocusInput from "@/components/FocusInput.tsx";
 
 
 
@@ -72,7 +72,8 @@ function App() {
                     {/*<Timer/>*/}
                     {/*<OnlineStatus/>*/}
                     {/*<AutoRedirect/>*/}
-                    <WindowsSize/>
+                    {/*<WindowsSize/>*/}
+                    <FocusInput/>
 
                 </Card>
 
