@@ -17,11 +17,10 @@
 //import NameChangerWithEffect from "@/components/NameChangerWithEffect.tsx";
 //import Timer from "./components/Timer.tsx";
 //import CountDown from "@/components/CountDown.tsx";
+//import OnlineStatus from "./components/OnlineStatus.tsx";
 import Card from "./components/Card.tsx";
 import LayoutWithTitle from "@/components/LayoutWithTitle.tsx";
-import OnlineStatus from "./components/OnlineStatus.tsx";
-
-
+import AutoRedirect from "@/components/AutoRedirect.tsx";
 
 
 
@@ -69,7 +68,8 @@ function App() {
                     {/*<CounterAdvancedWithCustomHook/>*/}
                     {/*<NameChangerWithEffect/>*/}
                     {/*<Timer/>*/}
-                    <OnlineStatus/>
+                    {/*<OnlineStatus/>*/}
+                    <AutoRedirect/>
 
                 </Card>
 
