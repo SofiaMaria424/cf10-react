@@ -22,9 +22,10 @@
 //import WindowsSize from "@/components/WindowsSize.tsx";
 //import StopWatch from "@/components/StopWatch.tsx";
 //import ChatBot from "@/components/ChatBot.tsx";
+//import LoginForm from "@/components/LoginForm.tsx";
 import Card from "./components/Card.tsx";
 import LayoutWithTitle from "@/components/LayoutWithTitle.tsx";
-import LoginForm from "@/components/LoginForm.tsx";
+import PreviousValue from "@/components/PreviousValue.tsx";
 
 
 
@@ -77,7 +78,8 @@ function App() {
                     {/*<WindowsSize/>*/}
                     {/*<StopWatch/>*/}
                     {/*<ChatBot/>*/}
-                    <LoginForm/>
+                    {/* <LoginForm/>*/}
+                    <PreviousValue/>
 
                 </Card>
 
