@@ -20,11 +20,10 @@
 //import OnlineStatus from "./components/OnlineStatus.tsx";
 //import AutoRedirect from "@/components/AutoRedirect.tsx";
 //import WindowsSize from "@/components/WindowsSize.tsx";
-//import FocusInput from "@/components/FocusInput.tsx";
-//import CounterWithRef from "@/components/CounterWithRef.tsx";
+//import StopWatch from "@/components/StopWatch.tsx";
 import Card from "./components/Card.tsx";
 import LayoutWithTitle from "@/components/LayoutWithTitle.tsx";
-import StopWatch from "@/components/StopWatch.tsx";
+import ChatBot from "@/components/ChatBot.tsx";
 
 
 
@@ -75,7 +74,8 @@ function App() {
                     {/*<OnlineStatus/>*/}
                     {/*<AutoRedirect/>*/}
                     {/*<WindowsSize/>*/}
-                    <StopWatch/>
+                    {/*<StopWatch/>*/}
+                    <ChatBot/>
 
                 </Card>
 
