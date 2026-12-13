@@ -21,9 +21,10 @@
 //import AutoRedirect from "@/components/AutoRedirect.tsx";
 //import WindowsSize from "@/components/WindowsSize.tsx";
 //import StopWatch from "@/components/StopWatch.tsx";
+//import ChatBot from "@/components/ChatBot.tsx";
 import Card from "./components/Card.tsx";
 import LayoutWithTitle from "@/components/LayoutWithTitle.tsx";
-import ChatBot from "@/components/ChatBot.tsx";
+import LoginForm from "@/components/LoginForm.tsx";
 
 
 
@@ -75,7 +76,8 @@ function App() {
                     {/*<AutoRedirect/>*/}
                     {/*<WindowsSize/>*/}
                     {/*<StopWatch/>*/}
-                    <ChatBot/>
+                    {/*<ChatBot/>*/}
+                    <LoginForm/>
 
                 </Card>
 
