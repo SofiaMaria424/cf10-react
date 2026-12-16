@@ -12,10 +12,11 @@
 //import Counter from "@/components/Counter.tsx";
 //import CounterWithMoreStates from "@/components/CounterWithMoreStates.tsx";
 //import CounterAdvanced from "@/components/CounterAdvanced.tsx";
-//import NameChanger from "@/components/NameChanger.tsx";
+import NameChanger from "@/components/NameChanger.tsx";
 //import StateWithArray from "@/components/StateWithArray.tsx";
 //import CounterAdvancedWithCustomHook from "@/components/CounterAdvancedWithCustomHook.tsx";
 //import NameChangerWithEffect from "@/components/NameChangerWithEffect.tsx";
+import Timer from "@/components/Timer.tsx";
 //import CountDown from "@/components/CountDown.tsx";
 //import OnlineStatus from "@/components/OnlineStatus.tsx";
 //import AutoRedirect from "@/components/AutoRedirect.tsx";
@@ -26,10 +27,13 @@
 //import ChatBot from "@/components/ChatBot.tsx";
 //import LoginForm from "@/components/LoginForm.tsx";
 //import PreviousValue from "@/components/PreviousValue.tsx";
-// import Layout from "@/components/Layout.tsx";
-import Timer from "@/components/Timer.tsx";
 import {Route, Routes} from "react-router";
 import HomePage from "@/pages/HomePage.tsx";
+import UserPage from "@/pages/UserPage.tsx";
+import NotFoundPage from "@/pages/NotFoundPage.tsx";
+import RouterLayout from "@/components/RouterLayout.tsx";
+import SearchPage from "@/pages/SearchPage.tsx";
+// import Layout from "@/components/Layout.tsx";
 
 function App() {
 
@@ -93,8 +97,44 @@ function App() {
             {/*</Layout>*/}
 
             <Routes>
-                <Route path="/" element={<HomePage/>} />
-                <Route path="timer" element={<Timer/>} />
+
+                <Route element={<RouterLayout/>}>
+
+
+                    {/*http://localhost:5173/*/}
+                    <Route path="/" element={<HomePage/>} />
+                    {/*http://localhost:5173/timer*/}
+                    {/*<Route path="timer" element={<Timer/>} />*/}
+                    {/*http://localhost:5173/name-changer*/}
+                    {/*<Route path="name-changer" element={<NameChanger/>} />*/}
+
+                    <Route path="examples">
+                        {/* http://localhost:5173/examples/ */}
+                        {/*<Route path="" element={<Timer/>} />*/}
+                        {/* http://localhost:5173/examples/timer */}
+                        {/*<Route path="timer" element={<Timer/>} />*/}
+                        {/* http://localhost:5173/examples/timer
+          http://localhost:5173/examples */}
+                        <Route path="timer?" element={<Timer/>} />
+                        {/* http://localhost:5173/examples/name-changer */}
+                        <Route path="name-changer" element={<NameChanger/>} />
+                    </Route>
+
+                    {/* http://localhost:5173/users/15 */}
+                    {/*<Route path="users/:userId" element={<UserPage/>} />*/}
+                    <Route path="users">
+                        <Route path=":userId" element={<UserPage/>} />
+                    </Route>
+
+                    {/*<Route path="files/*" element={<File/>}/>*/}
+                    {/*const params = useParms()*/}
+                    {/*const filePath = params["*"];*/}
+
+                    {/*http://localhost:5173/search?query=coding+factory&page=10*/}
+                    <Route path="search" element={<SearchPage/>} />
+
+                </Route>
+                <Route path="*" element={<NotFoundPage/>} />
             </Routes>
 
         </>
