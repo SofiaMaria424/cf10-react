@@ -33,6 +33,10 @@ import UserPage from "@/pages/UserPage.tsx";
 import NotFoundPage from "@/pages/NotFoundPage.tsx";
 import RouterLayout from "@/components/RouterLayout.tsx";
 import SearchPage from "@/pages/SearchPage.tsx";
+import ControlledInput from "@/components/ControlledInput.tsx";
+import UncontrolledInput from "@/components/UncontrolledInput.tsx";
+import MultifieldForm from "@/components/MultifieldForm.tsx";
+import MultifieldFormWithValidation from "@/components/MultifieldFormWithValidation.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -118,6 +122,14 @@ function App() {
                         <Route path="timer?" element={<Timer/>} />
                         {/* http://localhost:5173/examples/name-changer */}
                         <Route path="name-changer" element={<NameChanger/>} />
+                        {/* http://localhost:5173/examples/controlled-input */}
+                        <Route path="controlled-input" element={<ControlledInput/>} />
+                        {/* http://localhost:5173/examples/uncontrolled-input */}
+                        <Route path="uncontrolled-input" element={<UncontrolledInput/>} />
+
+                        {/*http://localhost:5173/examples/multifield-form*/}
+                        <Route path="multifield-form" element={<MultifieldForm/>} />
+                        <Route path="multifield-form-validation" element={<MultifieldFormWithValidation/>} />
                     </Route>
 
                     {/* http://localhost:5173/users/15 */}
@@ -132,6 +144,7 @@ function App() {
 
                     {/*http://localhost:5173/search?query=coding+factory&page=10*/}
                     <Route path="search" element={<SearchPage/>} />
+
 
                 </Route>
                 <Route path="*" element={<NotFoundPage/>} />
